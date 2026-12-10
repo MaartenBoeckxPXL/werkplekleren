@@ -4,30 +4,81 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site MAarten Boeckx5</title>
+    <title>Site Maarten Boeckx</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
     <header>
         <nav>
-            <ul>
-                <li>Home</li>
+            <ul class="navigatie">
+                <li><a href=""></a>Home</a></li>
                 <li>Bezoek</li>
                 <li>Portfolio</li>
             </ul>
             <img src="" alt="logo">
         </nav>
     </header>
-    <main></main>
-    <h1>Welkom op mijn site</h1>
+    <main>
+        <article>
+            <h1>Welkom op mijn site</h1>
+            <p>Ik ben Maarten Boeckx, een student in het graduaat Digitale Vormgeving aan de PXL te Diepenbeek.</p>
+        </article>
+
+        <!--<article>
+            <h2>Projecten</h2>
+            <p>Hieronder zie je enkele van mijn projecten die ik heb gemaakt tijdens mijn opleiding & vrije tijd.</p>
+        </article>-->
+
+        <article>
+            <h2>Projecten</h2>
+            <p>Hieronder zie je enkele van mijn projecten die ik heb gemaakt tijdens mijn opleiding &amp; vrije tijd.
+            </p>
+
+            <p class="slideshow">
+
+                <span class="mijnSlides fade">
+                    <span class="nummeringSlides">1 / 3</span>
+                    <img src="assets/visitekaartje copy.svg" alt="Achtergrond visitekaartje">
+                    <span class="Caption">Achtergrond visitekaartje - Photoshop</span>
+                </span>
+
+                <span class="mijnSlides fade">
+                    <span class="nummeringSlides">2 / 3</span>
+                    <img src="assets/bergen.svg" alt="Bergen">
+                    <span class="Caption">Bergen - Illustrator</span>
+                </span>
+
+                <span class="mijnSlides fade">
+                    <span class="nummeringSlides">3 / 3</span>
+                    <img src="assets/zakje vol goesting copy.jpg" alt="Zakske vol goesting">
+                    <span class="Caption">Zakske vol goesting - onbestaand product reclame</span>
+                </span>
+
+                <button class="vorige" onclick="plusSlides(-1)" aria-label="Vorige">&#10094;</button>
+                <button class="volgende" onclick="plusSlides(1)" aria-label="Volgende">&#10095;</button>
+            </p>
+
+            <p style="text-align:center">
+                <span class="radio" onclick="currentSlide(1)"></span>
+                <span class="radio" onclick="currentSlide(2)"></span>
+                <button:r class="radio" onclick="currentSlide(3)"></button:r>
+                
+            </p>
+        </article>
+        <article>
+            <h2>Bezoek aan bedrijf</h2>
+        </article>
     </main>
     <footer><img src="" alt="logo">
-        <ul>
-            <li>Contact</li>
-            <li><a href="http://">LinkdIn</a></li>
+        <dl class="footer">
+            <li>
+                <h3>Contact</h3>
+            </li>
+            <li><a href="https://www.linkedin.com/in/maarten-boeckx-34870912a/">LinkdIn</a></li>
             <li>Mail</li>
-        </ul>
+        </dl>
     </footer>
 </body>
 
