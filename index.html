@@ -33,42 +33,48 @@
 
         <article>
             <h2>Projecten</h2>
-            <p>Hieronder zie je enkele van mijn projecten die ik heb gemaakt tijdens mijn opleiding &amp; vrije tijd.
+            <p class="bovenSlideshow">Hieronder zie je enkele van mijn projecten die ik heb gemaakt tijdens mijn
+                opleiding &amp; vrije tijd.
             </p>
 
-            <p class="slideshow">
+            <div class="slideshow-container">
 
-                <span class="mijnSlides fade">
-                    <span class="nummeringSlides">1 / 3</span>
-                    <img src="assets/visitekaartje copy.svg" alt="Achtergrond visitekaartje">
-                    <span class="Caption">Achtergrond visitekaartje - Photoshop</span>
-                </span>
+                <div class="mySlides fade">
+                    <div class="numbertext">1 / 3</div>
+                    <img src="assets/visitekaartje copy.svg" style="width:100%">
+                    <div class="text">Achtergrond visitekaartje</div>
+                </div>
 
-                <span class="mijnSlides fade">
-                    <span class="nummeringSlides">2 / 3</span>
-                    <img src="assets/bergen.svg" alt="Bergen">
-                    <span class="Caption">Bergen - Illustrator</span>
-                </span>
+                <div class="mySlides fade">
+                    <div class="numbertext">2 / 3</div>
+                    <img src="assets/zakje vol goesting copy.jpg" style="width:100%">
+                    <div class="text">Zakske vol goesting</div>
+                </div>
 
-                <span class="mijnSlides fade">
-                    <span class="nummeringSlides">3 / 3</span>
-                    <img src="assets/zakje vol goesting copy.jpg" alt="Zakske vol goesting">
-                    <span class="Caption">Zakske vol goesting - onbestaand product reclame</span>
-                </span>
+                <div class="mySlides fade">
+                    <div class="numbertext">3 / 3</div>
+                    <img src="assets/bergen.svg" style="width:100%">
+                    <div class="text">Bergen</div>
+                </div>
 
-                <button class="vorige" onclick="plusSlides(-1)" aria-label="Vorige">&#10094;</button>
-                <button class="volgende" onclick="plusSlides(1)" aria-label="Volgende">&#10095;</button>
-            </p>
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+            <br>
 
-            <p style="text-align:center">
-                <span class="radio" onclick="currentSlide(1)"></span>
-                <span class="radio" onclick="currentSlide(2)"></span>
-                <button:r class="radio" onclick="currentSlide(3)"></button:r>
-                
-            </p>
+            <div style="text-align:center">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
         </article>
         <article>
-            <h2>Bezoek aan bedrijf</h2>
+            <h2>Bezoek aan bedrijf - Phobes &amp; Actor</h2>
+            <img src="assets/Bord.jpg" alt="bord met uitleg branding" class="afbeeldingenBedrijfsbezoek">
+            <img src="assets/Projecten_PhobesActor.jpg" alt="Projecten die Phobes&actor heeft gedaan"
+                class="afbeeldingenBedrijfsbezoek">
+            <img src="assets/Stickerkunst.jpg" alt="Kunst gemaakt door Carlo met behulp van stickers"
+                class="afbeeldingenBedrijfsbezoek">
         </article>
     </main>
     <footer><img src="" alt="logo">

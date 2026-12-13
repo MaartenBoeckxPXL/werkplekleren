@@ -10,7 +10,9 @@ ul {
     color: azure;
 }
 
-body { background-color: rgb(252, 253, 247)}
+body {
+    background-color: rgb(252, 253, 247)
+}
 
 header {
     position: sticky;
@@ -19,29 +21,19 @@ header {
     align-items: center;
     justify-content: center;
     background-color: rgba(19, 180, 159);
+    z-index: 10;
 }
 
 footer {
-    background-color: rgb(19, 180, 159,0.650);
+    background-color: rgb(19, 180, 159, 0.650);
 }
 
-dl {text-align: center;}
-
-header nav li {
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    z-index: 1;
-}
-
-
-footer img {
-    display: flex;
-z-index: 0;
+dl {
+    text-align: center;
 }
 
 button {
-    background-color: bisque;
+    background-color: black;
 }
 
 h1 {
@@ -52,30 +44,109 @@ h2 {
     text-align: center;
 }
 
-.slideshow {
+footer img {
+    display: flex;
+    z-index: 0;
+}
+
+header nav li {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.afbeeldingenBedrijfsbezoek {
+    width: 200px;
+    height: 200px;
+}
+
+.bovenSlideshow {
+    margin-bottom: 0.70rem;
+    text-align: center;
+}
+
+.slideshow-container {
     max-width: 1000px;
     position: relative;
-    margin: 0 auto;
-    overflow: hidden;
-    border-radius: 6px;
+    margin: auto;
 }
 
-.mijnSlides {
+.mySlides {
     display: none;
-    position: relative;
 }
 
-.Caption {
-    display: block;
+.prev,
+.next {
+    cursor: pointer;
     position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    margin: 0;
-    padding: 24px 12px 12px;
-    box-sizing: border-box;
-    color: #f2f2f2;
+    top: 50%;
+    width: auto;
+    margin-top: -22px;
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+}
+
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover,
+.next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.text {
+    color: #06073a;
     font-size: 15px;
+    padding: 8px 12px;
+    position: absolute;
+    bottom: 8px;
+    width: 100%;
     text-align: center;
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+}
+
+.numbertext {
+    color: #f2f2f2;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+    text-align: center;
+}
+
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active,
+.dot:hover {
+    background-color: #717171;
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {
+        opacity: .4
+    }
+
+    to {
+        opacity: 1
+    }
 }
