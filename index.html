@@ -13,21 +13,22 @@
     <header>
         <nav>
             <ul class="navigatie">
-                <li><a href=""></a>Home</a></li>
-                <li>Bezoek</li>
-                <li>Portfolio</li>
+                <span class="navigatielijst">
+                    <li><a href="#bedrijfsbezoek">Bezoek aan bedrijf</a></li>
+                    <li><a href="#Projects">Projecten</a></li>
+                </span>
             </ul>
-            <img src="assets/placeholder.svg" alt="logo">
+            <img src="assets/placeholder.svg" alt="logo" class="logo">
         </nav>
     </header>
     <main>
-        <article>
+        <article id="home">
             <h1>Welkom op mijn site</h1>
             <p class="intro">Ik ben Maarten Boeckx, een student in het graduaat Digitale Vormgeving aan de PXL te
                 Diepenbeek.</p>
         </article>
 
-        <article>
+        <article id="Projects">
             <h2>Projecten</h2>
             <p class="bovenSlideshow">Hieronder zie je enkele van mijn projecten die ik heb gemaakt tijdens mijn
                 opleiding &amp; vrije tijd.
@@ -37,19 +38,19 @@
 
                 <div class="mySlides fade">
                     <div class="numbertext">1 / 3</div>
-                    <img src="assets/visitekaartje copy.svg" style="width:100%">
+                    <img src="assets/visitekaartje copy.svg" class="afb1">
                     <div class="text">Achtergrond visitekaartje</div>
                 </div>
 
                 <div class="mySlides fade">
                     <div class="numbertext">2 / 3</div>
-                    <img src="assets/zakje vol goesting copy.jpg" style="width:100%">
+                    <img src="assets/zakje vol goesting copy.jpg" class="afb2">
                     <div class="text">Zakske vol goesting</div>
                 </div>
 
                 <div class="mySlides fade">
                     <div class="numbertext">3 / 3</div>
-                    <img src="assets/bergen.svg" style="width:100%">
+                    <img src="assets/bergen.svg" class="afb3">
                     <div class="text">Bergen</div>
                 </div>
 
@@ -64,10 +65,15 @@
                 <span class="dot" onclick="currentSlide(3)"></span>
             </div>
         </article>
-        <article>
+        <article id="bedrijfsbezoek">
             <h2>Bezoek aan bedrijf - Phobes &amp; Actor</h2>
-            <p class="uitleg">tijdens het bezoek aan Phobes & actor kreeg ik de rondleiding van Carlo, hij nam me mee op avontuur doorheen zijn bedrijf, ik heb elk hoekje gezien bij Phobes & Actor. Carlo en zijn team zijn zowel offline, als online bezig met het maken van reclamefolders, websites, verpakkingen, zelfs kunst! Carlo liet me enkele van zijn werken zien en vertelde me uitgebreid zijn gedachtegang.
-                Hij zei me ook dat in een wereld waar digitale media zo belangrijk zijn geworden, de offline media nog belangrijker wordt, omdat men dit effectief nog kan vasthouden en vanuit verschillende hoeken kan bekijken. Dit kan niet met een digitaal iets zoals een website.
+            <p class="uitleg">tijdens het bezoek aan Phobes & actor kreeg ik de rondleiding van Carlo, hij nam me mee op
+                avontuur doorheen zijn bedrijf, ik heb elk hoekje gezien bij Phobes & Actor. Carlo en zijn team zijn
+                zowel offline, als online bezig met het maken van reclamefolders, websites, verpakkingen, zelfs kunst!
+                Carlo liet me enkele van zijn werken zien en vertelde me uitgebreid zijn gedachtegang.
+                Hij zei me ook dat in een wereld waar digitale media zo belangrijk zijn geworden, de offline media nog
+                belangrijker wordt, omdat men dit effectief nog kan vasthouden en vanuit verschillende hoeken kan
+                bekijken. Dit kan niet met een digitaal iets zoals een website.
             </p>
             <img src="assets/Bord.jpg" alt="bord met uitleg branding" class="afbeeldingenBedrijfsbezoek">
             <img src="assets/Projecten_PhobesActor.jpg" alt="Projecten die Phobes&actor heeft gedaan"
@@ -76,7 +82,7 @@
                 class="afbeeldingenBedrijfsbezoek">
         </article>
     </main>
-    <footer><img src="" alt="logo">
+    <footer><img src="assets/placeholder.svg" alt="logo" class="logo">
         <dl class="footer">
             <li>
                 <h3>Contact</h3>
