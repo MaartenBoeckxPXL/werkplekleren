@@ -4,6 +4,22 @@
     margin: 0;
 }
 
+@font-face {
+    font-family: "Modak";
+    src: url("assets/Fonts/Modak/Modak-Regular.ttf") format("ttf");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "MochiyPopPOne";
+    src: url("assets/Fonts/MochiyPopPOne/MochiyPopPOne-Regular.ttf") format("ttf");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 ul {
     display: flex;
     list-style-type: none;
@@ -18,7 +34,7 @@ header {
     position: sticky;
     top: 0;
     display: flex;
-    align-items: center;
+
     justify-content: center;
     background-color: rgba(19, 180, 159);
     z-index: 10;
@@ -33,11 +49,13 @@ dl {
 }
 
 button {
+    font-family: "MochiyPopPOne";
     background-color: black;
 }
 
 h1 {
     text-align: center;
+    font-family: "modak";
 }
 
 h2 {
@@ -49,10 +67,12 @@ footer img {
     z-index: 0;
 }
 
-header nav li {
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
+.uitleg {
+    font-family: "MochiyPopPOne";
+}
+
+.intro {
+    text-align: center;
 }
 
 .afbeeldingenBedrijfsbezoek {
