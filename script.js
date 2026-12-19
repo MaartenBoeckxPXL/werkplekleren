@@ -1,26 +1,27 @@
 let slideIndex = 1;
 showSlides(slideIndex);
 
-function plusSlides(n) {
-    showSlides(slideIndex += n);
+function plusSlides(slideOffset) {
+    showSlides(slideIndex + slideOffset);
 }
 
-function currentSlide(n) {
-    showSlides(slideIndex = n);
+function currentSlide(slideNumber) {
+    showSlides(slideNumber);
 }
 
-function showSlides(n) {
-    let i;
+function showSlides(slideNumber) {
+    let index;
     let slides = document.getElementsByClassName("mySlides");
     let dots = document.getElementsByClassName("dot");
-    if (n > slides.length) { slideIndex = 1 }
-    if (n < 1) { slideIndex = slides.length }
-    for (i = 0; i < slides.length; i++) {
-        slides[i].style.display = "none";
+    if (slideNumber > slides.length) { slideNumber = 1 }
+    if (slideNumber < 1) { slideNumber = slides.length }
+    slideIndex = slideNumber;
+    for (index = 0; index < slides.length; index++) {
+        slides[index].style.display = "none";
     }
-    for (i = 0; i < dots.length; i++) {
-        dots[i].className = dots[i].className.replace(" active", "");
+    for (index = 0; index < dots.length; index++) {
+        dots[index].className = dots[index].className.replace(" active", "");
     }
-    slides[slideIndex - 1].style.display = "block";
-    dots[slideIndex - 1].className += " active";
-} 
+    slides[slideNumber - 1].style.display = "block";
+    dots[slideNumber - 1].className += " active";
+}

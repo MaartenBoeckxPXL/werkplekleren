@@ -20,9 +20,9 @@
     font-display: swap;
 }
 
-img.logo {
-    width: 100px;
-    height: 100px;
+body {
+    background-color: rgb(252, 253, 247);
+    font-family: "MochiyPopPOne", sans-sarif;
 }
 
 ul {
@@ -31,9 +31,14 @@ ul {
     color: azure;
 }
 
-body {
-    background-color: rgb(252, 253, 247);
-    font-family: "MochiyPopPOne", sans-sarif;
+h1,
+h2 {
+    text-align: center;
+    font-family: "Modak", cursive;
+}
+
+button {
+    background-color: black;
 }
 
 header {
@@ -45,57 +50,56 @@ header {
     z-index: 10;
 }
 
+.navigatieBoven {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(0.5rem, 1vw, 1rem);
+}
+
+.navigatielijst {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.15rem, 0.5vw, 0.3rem);
+}
+
+.navigatieBoven .logo {
+    width: clamp(3rem, 8vw, 6.25rem);
+    height: auto;
+}
+
 footer {
+    position: relative;
     background-color: #43B0AF;
+    min-height: 7rem;
+    padding: 0.625rem;
+}
+
+.logo {
+    display: block;
+    width: 100px;
+    height: auto;
+}
+
+.footer {
+    text-align: center;
+}
+
+footer .logo {
+    position: absolute;
+    top: 0.625rem;
+    left: 0.625rem;
+    width: clamp(2.5rem, 8vw, 6.25rem);
+    height: auto;
+    z-index: 0;
 }
 
 dl {
     text-align: center;
 }
 
-button {
-    font-family: "MochiyPopPOne", sans-sarif;
-    background-color: black;
-}
-
-h1 {
-    text-align: center;
-    font-family: "Modak", cursive;
-}
-
-h2 {
-    text-align: center;
-    font-family: "Modak", cursive;
-}
-
-footer img {
-    display: flex;
-    z-index: 0;
-}
-
-img.afb1,
-img.afb2,
-img.afb3 {
-    object-fit: contain;
-}
-
-.navigatielijst {
-    display: inline-block;
-    flex: content;
-}
-
-.uitleg {
-    font-family: "MochiyPopPOne", sans-sarif;
-}
-
 .intro {
     text-align: center;
-    font-family: "MochiyPopPOne", sans-sarif;
-}
-
-.afbeeldingenBedrijfsbezoek {
-    width: 200px;
-    height: 200px;
 }
 
 .bovenSlideshow {
@@ -111,6 +115,13 @@ img.afb3 {
 
 .mySlides {
     display: none;
+}
+
+.mySlides img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
 }
 
 .prev,
@@ -129,24 +140,23 @@ img.afb3 {
     user-select: none;
 }
 
-.LinedIn:hover,
-.Mail:hover {
-    color: #000000;
-}
-
-.LinedIn,
-.Mail {
-    color: azure;
-}
-
 .next {
     right: 0;
-    border-radius: 3px 0 0 3px;
+    border-radius: 3px;
 }
 
 .prev:hover,
 .next:hover {
     background-color: rgba(0, 0, 0, 0.8);
+}
+
+.numbertext {
+    color: #777777;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+    text-align: center;
 }
 
 .text {
@@ -157,12 +167,7 @@ img.afb3 {
     text-align: center;
 }
 
-.numbertext {
-    color: #777777;
-    font-size: 12px;
-    padding: 8px 12px;
-    position: absolute;
-    top: 0;
+.divdots {
     text-align: center;
 }
 
@@ -180,6 +185,22 @@ img.afb3 {
 .active,
 .dot:hover {
     background-color: #717171;
+}
+
+.afbeeldingenBedrijfsbezoek {
+    width: 200px;
+    height: 200px;
+    flex-wrap: wrap;
+}
+
+.LinedIn,
+.Mail {
+    color: azure;
+}
+
+.LinedIn:hover,
+.Mail:hover {
+    color: #000000;
 }
 
 .fade {
