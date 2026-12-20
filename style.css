@@ -21,7 +21,7 @@
 }
 
 body {
-    background-color: rgb(252, 253, 247);
+    background-color: #D9D9D9;
     font-family: "MochiyPopPOne", sans-sarif;
 }
 
@@ -29,6 +29,10 @@ ul {
     display: flex;
     list-style-type: none;
     color: azure;
+}
+
+q {
+    font-style: italic;
 }
 
 h1,
@@ -50,6 +54,28 @@ header {
     z-index: 10;
 }
 
+footer {
+    position: relative;
+    background-color: #43B0AF;
+    min-height: 7rem;
+    padding: 0.625rem;
+}
+
+dl,
+li {
+    text-align: center;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+.bedrijfsbezoekImg {
+    display: flex;
+    align-items: center;
+    gap: 1.5%;
+    justify-content: center;
+    margin: 1rem 0.5rem;
+}
+
 .navigatieBoven {
     display: flex;
     align-items: center;
@@ -60,19 +86,12 @@ header {
 .navigatielijst {
     display: flex;
     align-items: center;
-    gap: clamp(0.15rem, 0.5vw, 0.3rem);
+    gap: clamp(0.15rem, 0.5vw, rem);
 }
 
 .navigatieBoven .logo {
     width: clamp(3rem, 8vw, 6.25rem);
     height: auto;
-}
-
-footer {
-    position: relative;
-    background-color: #43B0AF;
-    min-height: 7rem;
-    padding: 0.625rem;
 }
 
 .logo {
@@ -81,24 +100,21 @@ footer {
     height: auto;
 }
 
-.footer {
-    text-align: center;
+.offon {
+    font-weight: bold;
+    color: #180463;
 }
 
-footer .logo {
-    position: absolute;
-    top: 0.625rem;
-    left: 0.625rem;
-    width: clamp(2.5rem, 8vw, 6.25rem);
-    height: auto;
-    z-index: 0;
+.quote {
+    font-size: larger;
+    font-weight: 700;
+    margin: 0.25rem;
 }
 
-dl {
-    text-align: center;
-}
-
-.intro {
+.intro,
+#bedrijfsbezoek p,
+.footer,
+.divdots {
     text-align: center;
 }
 
@@ -113,17 +129,6 @@ dl {
     margin: auto;
 }
 
-.mySlides {
-    display: none;
-}
-
-.mySlides img {
-    display: block;
-    width: 100%;
-    height: 250px;
-    object-fit: contain;
-}
-
 .prev,
 .next {
     cursor: pointer;
@@ -136,7 +141,7 @@ dl {
     font-weight: bold;
     font-size: 18px;
     transition: 0.6s ease;
-    border-radius: 0 3px 3px 0;
+    border-radius: 5px;
     user-select: none;
 }
 
@@ -167,10 +172,6 @@ dl {
     text-align: center;
 }
 
-.divdots {
-    text-align: center;
-}
-
 .dot {
     cursor: pointer;
     height: 15px;
@@ -193,14 +194,9 @@ dl {
     flex-wrap: wrap;
 }
 
-.LinedIn,
+.LinkedIn,
 .Mail {
     color: azure;
-}
-
-.LinedIn:hover,
-.Mail:hover {
-    color: #000000;
 }
 
 .fade {
@@ -216,4 +212,32 @@ dl {
     to {
         opacity: 1
     }
+}
+
+a:visited,
+a:active {
+    color: #00015e;
+    text-decoration: none;
+}
+
+a:hover,
+a:link {
+    color: #640f75;
+    text-decoration: none;
+}
+
+footer .logo {
+    position: absolute;
+    top: 0.625rem;
+    left: 0.625rem;
+    width: clamp(2.5rem, 8vw, 6.25rem);
+    height: auto;
+    z-index: 0;
+}
+
+.mySlides img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
 }
