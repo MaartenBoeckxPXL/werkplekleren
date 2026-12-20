@@ -4,6 +4,75 @@
     margin: 0;
 }
 
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 16px;
+        min-width: 0;
+    }
+
+    body header {
+        height: auto;
+        min-height: 5rem;
+    }
+
+    #navheader,
+    #navheader>span {
+        width: 100%;
+        min-height: 5rem;
+    }
+
+    #navheader>span {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+        padding: 0 0.75rem;
+    }
+
+    #navheader .linkBedrijf,
+    #navheader .linkProjects {
+        position: static;
+        width: auto;
+        height: auto;
+        flex: 1 1 0;
+        justify-content: center;
+        text-align: center;
+    }
+
+    header #navheader .logo {
+        position: static;
+        width: clamp(2.5rem, 12vw, 4rem);
+        height: auto;
+    }
+
+    main {
+        width: 100%;
+        padding: 0 1rem;
+    }
+
+    main p {
+        overflow-wrap: anywhere;
+    }
+
+    .slideshow-container {
+        max-width: 100%;
+    }
+
+    .slideshow-container .mySlides img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .bedrijfsbezoekImg {
+        flex-wrap: wrap;
+    }
+
+    .bedrijfsbezoekImg img {
+        width: min(100%, 12.5rem);
+        height: auto;
+    }
+}
+
 @font-face {
     font-family: "Modak";
     src: url("assets/Fonts/Modak/Modak-Regular.ttf") format("ttf");
@@ -18,6 +87,16 @@
     font-weight: 400;
     font-style: normal;
     font-display: swap;
+}
+
+@keyframes fade {
+    from {
+        opacity: .4
+    }
+
+    to {
+        opacity: 1
+    }
 }
 
 body {
@@ -38,7 +117,8 @@ q {
 h1,
 h2 {
     text-align: center;
-    font-family: "Modak", cursive;
+    font-family: "Modak", sans-serif;
+    color: #640f75;
 }
 
 button {
@@ -50,14 +130,15 @@ header {
     top: 0;
     display: flex;
     justify-content: center;
-    background-color: #43B0AF;
     z-index: 10;
+    background-color: #43B0AF;
+    height: 7.5rem;
 }
 
 footer {
     position: relative;
     background-color: #43B0AF;
-    min-height: 7rem;
+    min-height: 7.5rem;
     padding: 0.625rem;
 }
 
@@ -68,36 +149,69 @@ li {
     list-style-type: none;
 }
 
-.bedrijfsbezoekImg {
+.navheader {
+    position: relative;
+}
+
+.linkProjects {
     display: flex;
-    align-items: center;
-    gap: 1.5%;
+    flex-wrap: wrap;
+    position: absolute;
+    right: 21.875rem;
+    top: 3.125rem;
+    height: 2.5rem;
+    width: 7.5rem;
     justify-content: center;
-    margin: 1rem 0.5rem;
 }
 
-.navigatieBoven {
+.linkProjects:hover {
     display: flex;
-    align-items: center;
+    flex-wrap: wrap;
+    position: absolute;
+    right: 21.875rem;
+    top: 3.125rem;
+    height: 2.5rem;
+    width: 7.5rem;
     justify-content: center;
-    gap: clamp(0.5rem, 1vw, 1rem);
+    background-color: #4bc2c0;
 }
 
-.navigatielijst {
-    display: flex;
-    align-items: center;
-    gap: clamp(0.15rem, 0.5vw, rem);
-}
-
-.navigatieBoven .logo {
-    width: clamp(3rem, 8vw, 6.25rem);
-    height: auto;
-}
-
-.logo {
+.linkBedrijf span {
     display: block;
-    width: 100px;
+}
+
+.linkBedrijf {
+    display: flex;
+    flex-wrap: wrap;
+    position: absolute;
+    left: 20.3125rem;
+    top: 3.125rem;
+    height: 2.5rem;
+    width: 7.5rem;
+    justify-content: center;
+}
+
+
+
+.linkBedrijf:hover {
+    display: flex;
+    flex-wrap: wrap;
+    position: absolute;
+    left: 20.3125rem;
+    top: 3.125rem;
+    height: 2.5rem;
+    width: 7.5rem;
+    justify-content: center;
+    background-color: #4bc2c0;
+}
+
+span .logo {
+    position: absolute;
+    display: block;
+    width: 6.25rem;
     height: auto;
+    top: 0.625rem;
+    left: 46.875rem;
 }
 
 .offon {
@@ -124,7 +238,7 @@ li {
 }
 
 .slideshow-container {
-    max-width: 250px;
+    max-width: 15.625rem;
     position: relative;
     margin: auto;
 }
@@ -135,11 +249,11 @@ li {
     position: absolute;
     top: 50%;
     width: auto;
-    margin-top: -22px;
-    padding: 16px;
+    margin-top: -0, 7272727272727273rem;
+    padding: 1rem;
     color: #43B0AF;
     font-weight: bold;
-    font-size: 18px;
+    font-size: 1rem;
     transition: 0.6s ease;
     border-radius: 5px;
     user-select: none;
@@ -150,15 +264,18 @@ li {
     border-radius: 3px;
 }
 
-.prev:hover,
-.next:hover {
-    background-color: rgba(0, 0, 0, 0.8);
+.bedrijfsbezoekImg {
+    display: flex;
+    align-items: center;
+    gap: 1.5%;
+    justify-content: center;
+    margin: 1rem 0.5rem;
 }
 
 .numbertext {
     color: #777777;
-    font-size: 12px;
-    padding: 8px 12px;
+    font-size: 0.75rem;
+    padding: 8px 0;
     position: absolute;
     top: 0;
     text-align: center;
@@ -166,7 +283,7 @@ li {
 
 .text {
     color: #06073a;
-    font-size: 15px;
+    font-size: 1rem;
     position: absolute;
     width: 100%;
     text-align: center;
@@ -174,9 +291,9 @@ li {
 
 .dot {
     cursor: pointer;
-    height: 15px;
-    width: 15px;
-    margin: 0 2px;
+    height: 0.94rem;
+    width: 0.94rem;
+    margin: 0 0.125rem;
     background-color: #bbb;
     border-radius: 50%;
     display: inline-block;
@@ -189,8 +306,8 @@ li {
 }
 
 .afbeeldingenBedrijfsbezoek {
-    width: 200px;
-    height: 200px;
+    width: 12.5rem;
+    height: 12.5rem;
     flex-wrap: wrap;
 }
 
@@ -202,16 +319,6 @@ li {
 .fade {
     animation-name: fade;
     animation-duration: 1.5s;
-}
-
-@keyframes fade {
-    from {
-        opacity: .4
-    }
-
-    to {
-        opacity: 1
-    }
 }
 
 a:visited,
@@ -230,7 +337,7 @@ footer .logo {
     position: absolute;
     top: 0.625rem;
     left: 0.625rem;
-    width: clamp(2.5rem, 8vw, 6.25rem);
+    width: 2.5rem;
     height: auto;
     z-index: 0;
 }
@@ -240,4 +347,9 @@ footer .logo {
     width: 100%;
     height: 250px;
     object-fit: contain;
+}
+
+.prev:hover,
+.next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
 }
