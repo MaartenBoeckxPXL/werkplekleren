@@ -307,7 +307,19 @@ a:active {
     text-decoration: none;
 }
 
+h2 a:hover,
+p a:visited,
 p a:link {
+    color: #fa0785;
+}
+
+h2 a:visited,
+h2 a:link {
+    color: #43B0AF;
+}
+
+
+p a:hover {
     text-decoration: none;
     color: #ffffff;
 }
