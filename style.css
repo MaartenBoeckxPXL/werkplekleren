@@ -42,7 +42,7 @@ body {
     background-attachment: fixed;
     background-repeat: no-repeat;
     font-family: "MochiyPopPOne", sans-serif;
-    min-height: 100%;
+    min-height: 100vh;
 }
 
 p {
@@ -506,8 +506,9 @@ footer .logo {
     }
 
     .profielfoto {
+        position: static;
         display: block;
-        max-width: 100%;
+        max-width: 50%;
         height: auto;
         margin: 0 auto;
     }
