@@ -355,7 +355,7 @@ footer .logo {
     background-color: #00015e;
 }
 
-@media screen and (max-width: 1920px) {
+@media screen and (max-width: 2250px) {
     body {
         min-width: 0;
     }
