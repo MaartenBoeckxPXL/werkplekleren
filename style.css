@@ -230,9 +230,8 @@ p,
 .next {
     cursor: pointer;
     position: absolute;
-    top: 50%;
+    top: 35%;
     width: auto;
-    margin-top: -0, 7272727272727273rem;
     padding: 1rem;
     color: #43B0AF;
     font-weight: bold;
